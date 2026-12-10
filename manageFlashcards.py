@@ -88,6 +88,7 @@ class ManageFlashcards:
                         backAttribute = ", ".join(r.location for r in rulerRegions)
                     case _:
                         print("Invalid Option\n")
+                        continue
                     
                 attributeLabels = {
                     "1": "Title",
