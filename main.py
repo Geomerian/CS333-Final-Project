@@ -26,7 +26,7 @@ def menu():
         print("Invalid choice, please enter a number\n")
         return None
     
-    return "menuOption"
+    return menuOption
 
 def main():
     
