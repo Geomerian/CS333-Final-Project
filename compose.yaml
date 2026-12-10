@@ -16,5 +16,16 @@ services:
       timeout: 5s
       retries: 10
 
+  app:
+    image: ghcr.io/geomerian/cs333-final-project:latest
+    environment:
+      DATABASE_URL: postgresql+psycopg2://flashcard:${POSTGRES_PASSWORD}@db:5432/rulersdata_db
+      TERM: xterm
+    depends_on:
+      db:
+        condition: service_healthy
+    stdin_open: true
+    tty: true
+
 volumes:
   postgres_data:
