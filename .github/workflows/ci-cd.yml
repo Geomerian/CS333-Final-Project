@@ -84,6 +84,8 @@ jobs:
       - name: Build Docker image
         run: |
           docker build \
+            --provenance=false \
+            --sbom=false \
             -t ghcr.io/geomerian/cs333-final-project:latest \
             -t ghcr.io/geomerian/cs333-final-project:${{ github.sha }} \
             .
