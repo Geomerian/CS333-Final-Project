@@ -1,0 +1,80 @@
+Ruler,Reign,Title,Nation,Nation Longevity,Era,Era Range,Dynasty,Dynasty Founded,Biome,Regions
+Augustus,27 BCE - 14 CE,Emperor,Roman Empire,27 BCE - 1453 CE,Antiquity,8th Century BCE - 5th Century CE,Julio-Claudian,27 BCE,"Forest, Shrubland, Desert","Western Europe, Southern Europe, Northern Africa, Western Asia"
+Caligula,37 - 41 CE,Emperor,Roman Empire,27 BCE - 1453 CE,Antiquity,8th Century BCE - 5th Century CE,Julio-Claudian,27 BCE,"Forest, Shrubland, Desert","Western Europe, Southern Europe, Northern Africa, Western Asia"
+Claudius,41 - 54 CE,Emperor,Roman Empire,27 BCE - 1453 CE,Antiquity,8th Century BCE - 5th Century CE,Julio-Claudian,27 BCE,"Forest, Shrubland, Desert","Northern Europe, Western Europe, Southern Europe, Northern Africa, Western Asia"
+Nero,54 - 68 CE,Emperor,Roman Empire,27 BCE - 1453 CE,Antiquity,8th Century BCE - 5th Century CE,Julio-Claudian,27 BCE,"Forest, Shrubland, Desert","Northern Europe, Western Europe, Southern Europe, Northern Africa, Western Asia"
+Vespasian,69 - 79 CE,Emperor,Roman Empire,27 BCE - 1453 CE,Antiquity,8th Century BCE - 5th Century CE,Flavian,69 CE,"Forest, Shrubland, Desert","Northern Europe, Western Europe, Southern Europe, Northern Africa, Western Asia"
+Trajan,98 - 117 CE,Emperor,Roman Empire,27 BCE - 1453 CE,Antiquity,8th Century BCE - 5th Century CE,Nerva-Antonine,96 CE,"Forest, Shrubland, Desert, Grassland","Northern Europe, Western Europe, Southern Europe, Eastern Europe, Northern Africa, Western Asia"
+Antoninus Pius,138 - 161,Emperor,Roman Empire,27 BCE - 1453 CE,Antiquity,8th Century BCE - 5th Century CE,Nerva-Antonine,96 CE,"Forest, Shrubland, Desert, Grassland","Northern Europe, Western Europe, Southern Europe, Eastern Europe, Northern Africa, Western Asia"
+Marcus Aurelius,161 - 180,Emperor,Roman Empire,27 BCE - 1453 CE,Antiquity,8th Century BCE - 5th Century CE,Nerva-Antonine,96 CE,"Forest, Shrubland, Desert, Grassland","Northern Europe, Western Europe, Southern Europe, Eastern Europe, Northern Africa, Western Asia"
+Septimius Severus,193 - 211,Emperor,Roman Empire,27 BCE - 1453 CE,Antiquity,8th Century BCE - 5th Century CE,Severan,193,"Forest, Shrubland, Desert, Grassland","Northern Europe, Western Europe, Southern Europe, Eastern Europe, Northern Africa, Western Asia"
+Caracalla,211 - 217,Emperor,Roman Empire,27 BCE - 1453 CE,Antiquity,8th Century BCE - 5th Century CE,Severan,193,"Forest, Shrubland, Desert, Grassland","Northern Europe, Western Europe, Southern Europe, Eastern Europe, Northern Africa, Western Asia"
+Gallienus,253 - 268,Emperor,Roman Empire,27 BCE - 1453 CE,Antiquity,8th Century BCE - 5th Century CE,Valerian ,253,"Forest, Shrubland, Desert, Grassland","Northern Europe, Western Europe, Southern Europe, Eastern Europe, Northern Africa, Western Asia"
+Aurelian,270 - 275,Emperor,Roman Empire,27 BCE - 1453 CE,Antiquity,8th Century BCE - 5th Century CE,,,"Forest, Shrubland, Desert, Grassland","Northern Europe, Western Europe, Southern Europe, Eastern Europe, Northern Africa, Western Asia"
+Diocletian,284 - 305,Emperor,Roman Empire,27 BCE - 1453 CE,Antiquity,8th Century BCE - 5th Century CE,,,"Forest, Shrubland, Desert","Northern Europe, Western Europe, Southern Europe, Northern Africa, Western Asia"
+Constantine I the Great,306 - 337,Emperor,Roman Empire,27 BCE - 1453 CE,Antiquity,8th Century BCE - 5th Century CE,Constantinian,306,"Forest, Shrubland, Desert","Northern Europe, Western Europe, Southern Europe, Northern Africa, Western Asia"
+Valentinian I,364 - 375,Emperor,Roman Empire,27 BCE - 1453 CE,Antiquity,8th Century BCE - 5th Century CE,Valentinian,364,"Forest, Shrubland, Desert","Northern Europe, Western Europe, Southern Europe, Northern Africa, Western Asia"
+Theodosius I,379 - 395,Emperor,Roman Empire,27 BCE - 1453 CE,Antiquity,8th Century BCE - 5th Century CE,Theodosian,379,"Forest, Shrubland, Desert","Northern Europe, Western Europe, Southern Europe, Northern Africa, Western Asia"
+Honorius,395 - 423,Emperor,Western Roman Empire,395 - 476,Antiquity,8th Century BCE - 5th Century CE,Theodosian,379,"Forest, Shrubland, Desert","Northern Europe, Western Europe, Southern Europe, Northern Africa"
+Majorian,457 - 461,Emperor,Western Roman Empire,395 - 476,Antiquity,8th Century BCE - 5th Century CE,,,"Forest, Shrubland","Western Europe, Southern Europe"
+Romulus Augustulus,475 - 476,Emperor,Western Roman Empire,395 - 476,Antiquity,8th Century BCE - 5th Century CE,,,"Forest, Shrubland","Western Europe, Southern Europe"
+Aethelstan,924 - 939,King,Kingdom of England,927 - 1707,Middle Ages,5th Century - 15th Century,Wessex,519,Forest,Northern Europe
+Aethelred the Unready,"978 - 1013, 1014 - 1016",King,Kingdom of England,927 - 1707,Middle Ages,5th Century - 15th Century,Wessex,519,Forest,Northern Europe
+Edward the Confessor,1042 - 1066,King,Kingdom of England,927 - 1707,Middle Ages,5th Century - 15th Century,Wessex,519,Forest,Northern Europe
+Harold Godwinson,1066,King,Kingdom of England,927 - 1707,Middle Ages,5th Century - 15th Century,Wessex,519,Forest,Northern Europe
+William I the Conqueror,1066 - 1087,King,Kingdom of England,927 - 1707,Middle Ages,5th Century - 15th Century,Normandy,911,Forest,"Northern Europe, Western Europe"
+Henry II,1154 - 1189,King,Kingdom of England,927 - 1707,Middle Ages,5th Century - 15th Century,Plantagenet,1126,Forest,"Northern Europe, Western Europe"
+John Lackland,1199 - 1216,King,Kingdom of England,927 - 1707,Middle Ages,5th Century - 15th Century,Plantagenet,1126,Forest,"Northern Europe, Western Europe"
+Edward I Longshanks,1272 - 1307,King,Kingdom of England,927 - 1707,Middle Ages,5th Century - 15th Century,Plantagenet,1126,Forest,"Northern Europe, Western Europe"
+Edward III,1327 - 1377,King,Kingdom of England,927 - 1707,Middle Ages,5th Century - 15th Century,Plantagenet,1126,Forest,"Northern Europe, Western Europe"
+Richard III,1483 - 1485,King,Kingdom of England,927 - 1707,Middle Ages,5th Century - 15th Century,York,1385,Forest,"Northern Europe, Western Europe"
+Henry VIII,1509 - 1547,King,Kingdom of England,927 - 1707,Early Modern Period,16th Century - 18th Century,Tudor,1485,Forest,"Northern Europe, Western Europe"
+Mary I,1553 - 1558,Queen,Kingdom of England,927 - 1707,Early Modern Period,16th Century - 18th Century,Tudor,1485,Forest,"Northern Europe, Western Europe"
+Elizabeth I,1558 - 1603,Queen,Kingdom of England,927 - 1707,Early Modern Period,16th Century - 18th Century,Tudor,1485,Forest,Northern Europe
+Charles I,1625 - 1649,King,Kingdom of England,927 - 1707,Early Modern Period,16th Century - 18th Century,Stuart,1371,Forest,"Northern Europe, Northern America"
+Oliver Cromwell,1653 - 1658,Lord Protector,Commonwealth of England,1649 - 1660,Early Modern Period,16th Century - 18th Century,,,"Forest, Tropical Rainforest","Northern Europe, Northern America, Caribbean"
+George III,1760 - 1820,King,United Kingdom of Great Britain and Ireland,1801 - 1922,Modern Period,19th Century - Present,Hanover,1634,"Forest, Tropical Rainforest, Savanna","Northern Europe, Western Europe, Northern America, Caribbean, Southern Asia, Eastern Africa"
+Victoria,1837 - 1901,Queen,United Kingdom of Great Britain and Ireland,1802 - 1922,Modern Period,19th Century - Present,Hanover,1634,"Forest, Tropical Rainforest, Savanna, Desert","Northern Europe, Eastern Africa, Western Africa, Southern Africa, Southern Asia, Northern America, Caribbean, Oceania"
+George V,1910 - 1936,King,United Kingdom of Great Britain and Northern Ireland,1922 - Present,Modern Period,19th Century - Present,Windsor,1917,"Forest, Tropical Rainforest, Savanna, Desert","Northern Europe, Northern America, Caribbean, Southern Asia, Eastern Africa, Western Africa, Southern Africa, Oceania"
+Elizabeth II,1952 - 2022,Queen,United Kingdom of Great Britain and Northern Ireland,1922 - Present,Modern Period,19th Century - Present,Windsor,1917,"Forest, Tropical Rainforest, Desert","Northern Europe, Northern America, Caribbean, Oceania"
+Charles III,2022 - Present,King,United Kingdom of Great Britain and Northern Ireland,1922 - Present,Modern Period,19th Century - Present,Windsor,1917,"Forest, Tropical Rainforest, Desert","Northern Europe, Northern America, Caribbean, Oceania"
+Clovis I,481 - 511,King,Kingdom of the Franks,481 - 843,Middle Ages,5th Century - 15th Century,Merovingian,481,Forest,Western Europe
+Charlemagne,768 - 814,King,Kingdom of the Franks,481 - 843,Middle Ages,5th Century - 15th Century,Carolingian,751,"Forest, Shrubland, Grassland","Western Europe, Southern Europe, Eastern Europe"
+Louis I the Pious,814 - 840,King,Kingdom of the Franks,481 - 843,Middle Ages,5th Century - 15th Century,Carolingian,751,"Forest, Shrubland, Grassland","Western Europe, Southern Europe, Eastern Europe"
+Charles II the Bald,843 - 877,King,Kingdom of the West Franks,843 - 987,Middle Ages,5th Century - 15th Century,Carolingian,751,Forest,Western Europe
+Robert I,922 - 923,King,Kingdom of the West Franks,843 - 987,Middle Ages,5th Century - 15th Century,Robertian,800,Forest,Western Europe
+Hugh Capet,987 - 996,King,Kingdom of France,"843 - 1792, 1814 - 1815, 1815 - 1848",Middle Ages,5th Century - 15th Century,Capet,987,Forest,Western Europe
+Louis VI the Fat,1108 - 1137,King,Kingdom of France,"844 - 1792, 1814 - 1815, 1815 - 1848",Middle Ages,5th Century - 15th Century,Capet,987,Forest,Western Europe
+Louis VII the Young,1137 - 1180,King,Kingdom of France,"845 - 1792, 1814 - 1815, 1815 - 1848",Middle Ages,5th Century - 15th Century,Capet,987,Forest,Western Europe
+Philip II Augustus,1180 - 1223,King,Kingdom of France,"846 - 1792, 1814 - 1815, 1815 - 1848",Middle Ages,5th Century - 15th Century,Capet,987,Forest,Western Europe
+Saint Louis IX,1226 - 1270,King,Kingdom of France,"847 - 1792, 1814 - 1815, 1815 - 1848",Middle Ages,5th Century - 15th Century,Capet,987,Forest,Western Europe
+Philip IV the Fair,1285 - 1314,King,Kingdom of France,"848 - 1792, 1814 - 1815, 1815 - 1848",Middle Ages,5th Century - 15th Century,Capet,987,Forest,Western Europe
+Charles VI the Mad,1380 - 1422,King,Kingdom of France,"849 - 1792, 1814 - 1815, 1815 - 1848",Middle Ages,5th Century - 15th Century,Valois,1284,Forest,Western Europe
+Charles VII,1422 - 1461,King,Kingdom of France,"850 - 1792, 1814 - 1815, 1815 - 1848",Middle Ages,5th Century - 15th Century,Valois,1284,Forest,Western Europe
+Francis I,1515 - 1547,King,Kingdom of France,"851 - 1792, 1814 - 1815, 1815 - 1848",Early Modern Period,16th Century - 18th Century,Valois-Angouleme,1284,Forest,Western Europe
+Louis XIV the Sun King,1643 - 1715,King,Kingdom of France,"852 - 1792, 1814 - 1815, 1815 - 1848",Early Modern Period,16th Century - 18th Century,Bourbon,1272,"Forest, Grassland, Tropical Rainforest","Western Europe, Northern America, Caribbean, South America"
+Louis XVI,1774 - 1792,King,Kingdom of France,"853 - 1792, 1814 - 1815, 1815 - 1848",Early Modern Period,16th Century - 18th Century,Bourbon,1272,"Forest, Grassland, Tropical Rainforest","Western Europe, Northern America, Caribbean, South America"
+Napoleon Bonaparte,"1804 - 1814, 1815",Emperor,First French Empire,"1804 - 1814, 1815",Modern Period,19th Century - Present,Bonaparte,1804,"Forest, Shrubland, Grassland, Tropical Rainforest","Western Europe, Southern Europe, Eastern Europe, Caribbean, South America, Eastern Africa"
+Louis XVIII,"1814 - 1815, 1815 - 1824",King,Kingdom of France,"853 - 1792, 1814 - 1815, 1815 - 1848",Modern Period,19th Century - Present,Bourbon,1272,"Forest, Tropical Rainforest","Western Europe, Caribbean, South America, Eastern Africa"
+Louis Philippe I,1830 - 1848,King,Kingdom of France,"854 - 1792, 1814 - 1815, 1815 - 1848",Modern Period,19th Century - Present,Orleans,1661,"Forest, Desert, Tropical Rainforest","Western Europe, Northern Africa, Caribbean, South America, Eastern Africa"
+Napoleon III,1852 - 1870,Emperor,Second French Empire,1852 - 1870,Modern Period,19th Century - Present,Bonaparte,1804,"Forest, Desert, Tropical Rainforest, Savanna","Western Europe, Northern Africa, Western Africa, Eastern Africa, Southern Asia, Caribbean, South America, Oceania"
+Rurik,862 - 879,Prince,Novgorod,859 - 880,Middle Ages,5th Century - 15th Century,Rurik,862,"Grassland, Taiga",Eastern Europe
+Oleg the Wise,879 - 912,Prince,Kievan Rus',880 - 1240,Middle Ages,5th Century - 15th Century,Rurik,862,"Grassland, Taiga",Eastern Europe
+Vladimir the Great,978 - 1015,Prince,Kievan Rus',880 - 1240,Middle Ages,5th Century - 15th Century,Rurik,862,"Grassland, Taiga",Eastern Europe
+Yaroslav the Wise,1019 - 1054,Grand Prince,Kievan Rus',880 - 1240,Middle Ages,5th Century - 15th Century,Rurik,862,"Grassland, Taiga",Eastern Europe
+Ivan III the Great,1462 - 1505,Grand Prince,Grand Principality of Moscow,1263 - 1547,Early Modern Period,16th Century - 18th Century,Rurik,862,"Grassland, Taiga",Eastern Europe
+Vasili III,1505 - 1533,Grand Prince,Grand Principality of Moscow,1263 - 1547,Early Modern Period,16th Century - 18th Century,Rurik,862,"Grassland, Taiga",Eastern Europe
+Ivan the Terrible,1533 - 1584,Tsar,Tsardom of Russia,1547 - 1721,Early Modern Period,16th Century - 18th Century,Rurik,862,"Grassland, Taiga",Eastern Europe
+Boris Godunov,1598 - 1605,Tsar,Tsardom of Russia,1547 - 1721,Early Modern Period,16th Century - 18th Century,Godunov,1598,"Grassland, Taiga","Eastern Europe, Northern Asia"
+Michael,1613 - 1645,Tsar,Tsardom of Russia,1547 - 1721,Early Modern Period,16th Century - 18th Century,Romanov,1613,"Grassland, Taiga","Eastern Europe, Northern Asia"
+Alexis,1645 - 1676,Tsar,Tsardom of Russia,1547 - 1721,Early Modern Period,16th Century - 18th Century,Romanov,1613,"Grassland, Taiga","Eastern Europe, Northern Asia"
+Feodor III,1676 - 1682,Tsar,Tsardom of Russia,1547 - 1721,Early Modern Period,16th Century - 18th Century,Romanov,1613,"Grassland, Taiga","Eastern Europe, Northern Asia"
+Peter the Great,1682 - 1725,Emperor,Russian Empire,1721 - 1917,Early Modern Period,16th Century - 18th Century,Romanov,1613,"Grassland, Forest, Taiga","Eastern Europe, Northern Asia, Northern Europe"
+Catherine I,1725 - 1727,Empress,Russian Empire,1721 - 1917,Early Modern Period,16th Century - 18th Century,Romanov,1613,"Grassland, Forest, Taiga","Eastern Europe, Northern Asia, Northern Europe"
+Peter II,1727 - 1730,Emperor,Russian Empire,1721 - 1917,Early Modern Period,16th Century - 18th Century,Romanov,1613,"Grassland, Forest, Taiga","Eastern Europe, Northern Asia, Northern Europe"
+Anna Ioannovna,1730 - 1740,Empress,Russian Empire,1721 - 1917,Early Modern Period,16th Century - 18th Century,Romanov,1613,"Grassland, Forest, Taiga","Eastern Europe, Northern Asia, Northern Europe"
+Elizabeth Petrovna,1741 - 1762,Empress,Russian Empire,1721 - 1917,Early Modern Period,16th Century - 18th Century,Romanov,1613,"Grassland, Forest, Taiga","Eastern Europe, Northern Asia, Northern Europe"
+Peter III,1762,Emperor,Russian Empire,1721 - 1917,Early Modern Period,16th Century - 18th Century,Holstein-Gottorp-Romanov,1613,"Grassland, Forest, Taiga","Eastern Europe, Northern Asia, Northern Europe"
+Catherine the Great,1762 - 1796,Empress,Russian Empire,1721 - 1917,Early Modern Period,16th Century - 18th Century,Holstein-Gottorp-Romanov,1613,"Grassland, Forest, Taiga, Tundra","Eastern Europe, Northern Asia, Northern Europe, Northern America"
+Alexander I,1801 - 1825,Emperor,Russian Empire,1721 - 1917,Modern Period,19th Century - Present,Holstein-Gottorp-Romanov,1613,"Grassland, Forest, Taiga, Tundra","Eastern Europe, Northern Asia, Northern Europe, Northern America, Central Asia"
+Nicholas II,1894 - 1917,Emperor,Russian Empire,1721 - 1917,Modern Period,19th Century - Present,Holstein-Gottorp-Romanov,1613,"Grassland, Forest, Taiga","Eastern Europe, Northern Asia, Northern Europe, Central Asia"
