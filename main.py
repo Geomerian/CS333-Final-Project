@@ -13,7 +13,7 @@ def menu():
     clearScreen()
 
     #Prints out different menu choices
-    print("\n*** Flashcard Tester Menu (Version 4) ***")
+    print("\n*** Flashcard Tester Menu (Version 5) ***")
     print("(1) Create New Flashcards")
     print("(2) Delete Flashcards")
     print("(3) Quiz Flashcards")
@@ -26,7 +26,7 @@ def menu():
         print("Invalid choice, please enter a number\n")
         return None
     
-    return "invalid"
+    return "menuOption"
 
 def main():
     
